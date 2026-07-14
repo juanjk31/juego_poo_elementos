@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/images">
+        <file alias="tierra.png">images/tierra.png</file>
+        <file alias="agua.png">images/agua.png</file>
+        <file alias="fuego.png">images/fuego.png</file>
+    </qresource>
+</RCC>
